@@ -1,0 +1,32 @@
+# Node data and configuration
+.republicd/
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+
+# Build artifacts
+*.tar.gz
+*.zip
+
+# Downloaded binaries
+republicd
+glibc-*
+
+# Environment files
+.env
+.env.local
